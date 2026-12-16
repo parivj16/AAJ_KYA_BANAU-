@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-cream: #EFE3D0;
+  --color-paper: #FBF6EE;
+  --color-sand: #E4D2BA;
+  --color-terracotta: #C87D4B;
+  --color-turmeric: #E2A642;
+  --color-coriander: #3C6E47;
+  --color-sage: #7F9E82;
+  --color-mustard: #B29B56;
+  --color-masala: #B64126;
+  --color-ink: #2A1D13;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+  }
+}
+
+@layer components {
+  .editorial-card {
+    @apply bg-paper/95 backdrop-blur-sm border border-ink/15 rounded-2xl shadow-card transition-all duration-200;
+  }
+
+  .editorial-card-interactive {
+    @apply bg-paper/95 backdrop-blur-sm border border-ink/15 rounded-2xl shadow-card hover:shadow-card-hover hover:-translate-y-0.5 transition-all duration-200 cursor-pointer;
+  }
+
+  .ui-btn {
+    @apply border border-ink/15 rounded-xl font-semibold transition-all duration-150 active:scale-[0.98] disabled:opacity-45 disabled:cursor-not-allowed;
+  }
+
+  .ui-chip {
+    @apply border border-ink/15 rounded-full font-medium transition-all duration-150 cursor-pointer select-none active:scale-[0.98];
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes kitchenDrift {
+  0% {
+    transform: scale(1.08) translate3d(0px, 0px, 0);
+  }
+  50% {
+    transform: scale(1.13) translate3d(-1.5%, -1%, 0);
+  }
+  100% {
+    transform: scale(1.08) translate3d(1%, 1.2%, 0);
+  }
+}
+
+.animate-kitchen-drift {
+  animation: kitchenDrift 32s ease-in-out infinite;
+}
+
+@keyframes warmGlow {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1.08);
+  }
+}
+
+.animate-warm-glow {
+  animation: warmGlow 14s ease-in-out infinite;
+}
+
+@keyframes soundwave {
+  0%, 100% {
+    transform: scaleY(0.5);
+  }
+  50% {
+    transform: scaleY(1.25);
+  }
+}
+
+.animate-soundwave {
+  animation: soundwave 0.75s ease-in-out infinite;
+  transform-origin: center;
+}
