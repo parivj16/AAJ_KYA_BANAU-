@@ -30,7 +30,7 @@ function KitchenAmbienceBg() {
 
       {/* Softly blurred, gently drifting real Desi Indian kitchen backdrop */}
       <img
-        src="/images/kitchen-bg.jpg"
+        src="./images/kitchen-bg.jpg"
         alt=""
         className="w-full h-full object-cover blur-[12px] opacity-[0.22] animate-kitchen-drift"
       />

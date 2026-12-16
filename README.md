@@ -2,6 +2,10 @@
 
 A responsive smart recipe, ingredient substitution, and cooking assistant tailored for Indian students and hostelers — built with **React**, **Vite**, and **Tailwind CSS**.
 
+## Live Shareable Links
+- **GitHub Pages**: https://parivj16.github.io/AAJ_KYA_BANAU-/
+- **1-Click Vercel Deploy**: https://vercel.com/new/clone?repository-url=https://github.com/parivj16/AAJ_KYA_BANAU-
+
 ## Key Features
 - **60 Curated Recipes + Any-Dish Search Builder**: Categorized across Breakfast, Rice & Bowls, Curries & Sabzi, Street & Snacks, Indo-Chinese, and Drinks & Sweets, with an instant on-demand recipe generator when searching for any custom dish.
 - **Strict Dietary, Material & Regional Views**: Separate **Vegetarian**, **Eggetarian**, and **Non-Vegetarian** sections, plus **Materials Present** matching and **Regional Kitchen** grouping across 7 Indian culinary traditions.

@@ -317,28 +317,28 @@ Respond in 2–3 concise, practical, affectionate sentences.`;
 
 function pickClosestDishPhoto(query) {
   const q = query.toLowerCase();
-  if (/paneer|shahi|kadai paneer|tikka/.test(q)) return '/images/dishes/paneer-butter-masala.jpg';
-  if (/palak|saag/.test(q)) return '/images/dishes/palak-paneer.jpg';
-  if (/chicken|murgh|keema/.test(q)) return '/images/dishes/butter-chicken.jpg';
-  if (/egg|anda|omelet/.test(q)) return '/images/dishes/egg-bhurji.jpg';
-  if (/biryani|pulao|tahri/.test(q)) return '/images/dishes/veg-biryani.jpg';
-  if (/fried rice|schezwan rice/.test(q)) return '/images/dishes/veg-fried-rice.jpg';
-  if (/noodle|pasta|macaroni|maggi|chowmein|ramen/.test(q)) return '/images/dishes/hakka-noodles.jpg';
-  if (/rajma/.test(q)) return '/images/dishes/rajma-chawal.jpg';
-  if (/kadhi/.test(q)) return '/images/dishes/kadhi-chawal.jpg';
-  if (/chole|chana/.test(q)) return '/images/dishes/chole-bhature.png';
-  if (/dosa|pesarattu|uttapam/.test(q)) return '/images/dishes/masala-dosa.jpg';
-  if (/idli|vada/.test(q)) return '/images/dishes/idli-vada.jpg';
-  if (/paratha|roti|naan|kulcha|thepla/.test(q)) return '/images/dishes/aloo-paratha.jpg';
-  if (/sandwich|toast|burger|bread/.test(q)) return '/images/dishes/bombay-sandwich.jpg';
-  if (/chaat|samosa|tikki|pani puri|bhel/.test(q)) return '/images/dishes/samosa-chaat.jpg';
-  if (/halwa|kheer|sweet|gulab|sheera/.test(q)) return '/images/dishes/suji-halwa.jpg';
-  if (/coffee|shake|chocolate/.test(q)) return '/images/dishes/cold-coffee.jpg';
-  if (/lassi|chaas|buttermilk|mango/.test(q)) return '/images/dishes/mango-lassi.jpg';
-  if (/chai|tea/.test(q)) return '/images/dishes/bun-maska-chai.jpg';
-  if (/soup/.test(q)) return '/images/dishes/tomato-soup.jpg';
-  if (/dal|khichdi|rice/.test(q)) return '/images/dishes/jeera-rice-dal.jpg';
-  return '/images/dishes/aloo-matar.jpg';
+  if (/paneer|shahi|kadai paneer|tikka/.test(q)) return './images/dishes/paneer-butter-masala.jpg';
+  if (/palak|saag/.test(q)) return './images/dishes/palak-paneer.jpg';
+  if (/chicken|murgh|keema/.test(q)) return './images/dishes/butter-chicken.jpg';
+  if (/egg|anda|omelet/.test(q)) return './images/dishes/egg-bhurji.jpg';
+  if (/biryani|pulao|tahri/.test(q)) return './images/dishes/veg-biryani.jpg';
+  if (/fried rice|schezwan rice/.test(q)) return './images/dishes/veg-fried-rice.jpg';
+  if (/noodle|pasta|macaroni|maggi|chowmein|ramen/.test(q)) return './images/dishes/hakka-noodles.jpg';
+  if (/rajma/.test(q)) return './images/dishes/rajma-chawal.jpg';
+  if (/kadhi/.test(q)) return './images/dishes/kadhi-chawal.jpg';
+  if (/chole|chana/.test(q)) return './images/dishes/chole-bhature.png';
+  if (/dosa|pesarattu|uttapam/.test(q)) return './images/dishes/masala-dosa.jpg';
+  if (/idli|vada/.test(q)) return './images/dishes/idli-vada.jpg';
+  if (/paratha|roti|naan|kulcha|thepla/.test(q)) return './images/dishes/aloo-paratha.jpg';
+  if (/sandwich|toast|burger|bread/.test(q)) return './images/dishes/bombay-sandwich.jpg';
+  if (/chaat|samosa|tikki|pani puri|bhel/.test(q)) return './images/dishes/samosa-chaat.jpg';
+  if (/halwa|kheer|sweet|gulab|sheera/.test(q)) return './images/dishes/suji-halwa.jpg';
+  if (/coffee|shake|chocolate/.test(q)) return './images/dishes/cold-coffee.jpg';
+  if (/lassi|chaas|buttermilk|mango/.test(q)) return './images/dishes/mango-lassi.jpg';
+  if (/chai|tea/.test(q)) return './images/dishes/bun-maska-chai.jpg';
+  if (/soup/.test(q)) return './images/dishes/tomato-soup.jpg';
+  if (/dal|khichdi|rice/.test(q)) return './images/dishes/jeera-rice-dal.jpg';
+  return './images/dishes/aloo-matar.jpg';
 }
 
 /**
@@ -568,7 +568,7 @@ Return ONLY valid JSON (no markdown fences) matching this exact shape:
     jugaadMeter: { level: 5, label: 'AI Mom Special 5/5' },
     presets: ['broke', 'one-pot'],
     regionTag: [momPersona.id],
-    image: '/images/dishes/dal-khichdi.jpg',
+    image: './images/dishes/dal-khichdi.jpg',
     baseServings: 1,
     isAIGenerated: true,
     description: `${momPersona.name}'s custom AI hostel recipe generated just for your room shelf!`,
