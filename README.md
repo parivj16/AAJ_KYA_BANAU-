@@ -4,7 +4,7 @@ A responsive smart recipe, ingredient substitution, and cooking assistant tailor
 
 ## Live Shareable Links
 - **GitHub Pages**: https://parivj16.github.io/AAJ_KYA_BANAU-/
-- **1-Click Vercel Deploy**: https://vercel.com/new/clone?repository-url=https://github.com/parivj16/AAJ_KYA_BANAU-
+
 
 ## Key Features
 - **60 Curated Recipes + Any-Dish Search Builder**: Categorized across Breakfast, Rice & Bowls, Curries & Sabzi, Street & Snacks, Indo-Chinese, and Drinks & Sweets, with an instant on-demand recipe generator when searching for any custom dish.
